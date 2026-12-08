@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-teacher-data-wiktionary"
+version = "0.1.0a1"
+description = "Words in every Emkay language from Wiktionary's translation tables – what a word is in another language, what it means, other words for it – as data for Emkay's teachers. Offline, nothing sent anywhere."
+readme = "README.md"
+license = {text = "CC-BY-SA-4.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.9"
+keywords = ["ovos", "openvoiceos", "emkay", "dictionary", "wiktionary", "translation", "vocabulary", "education", "data"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-teacher-data-wiktionary"
+Issues = "https://github.com/emkay-voice/ovos-teacher-data-wiktionary/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+
+[project.entry-points."ovos.teacher.data"]
+wiktionary = "ovos_teacher_data_wiktionary:DATA"
+
+[tool.setuptools]
+packages = ["ovos_teacher_data_wiktionary"]
+
+[tool.setuptools.package-data]
+ovos_teacher_data_wiktionary = ["data/*.tsv.gz"]
