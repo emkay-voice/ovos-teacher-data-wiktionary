@@ -52,6 +52,10 @@ curl -s https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.json
 It reads the 3.4 GB extract as it downloads and keeps nothing else (about 20
 minutes).
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Teachers](https://github.com/orgs/emkay-voice/discussions/categories/teachers) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-teacher-data-wiktionary/issues).
+
 ## License
 
 The data: **CC BY-SA 4.0** – see [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
