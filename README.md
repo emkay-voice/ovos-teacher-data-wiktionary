@@ -1,4 +1,4 @@
-# <img src='https://raw.githubusercontent.com/emkay-voice/design/main/icons/data-words.png' card_color='#37474F' width='50' height='50' style='vertical-align:bottom'/> Words from Wiktionary – data for Emkay's teachers
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-teacher-data-wiktionary/main/icon.png' card_color='#37474F' width='50' height='50' style='vertical-align:bottom'/> Words from Wiktionary – data for Emkay's teachers
 
 > **Concept** – an idea being tried out: built, but not yet used day to day.
 
